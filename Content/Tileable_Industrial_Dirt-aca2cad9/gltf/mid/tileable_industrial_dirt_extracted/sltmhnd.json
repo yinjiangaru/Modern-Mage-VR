@@ -1,0 +1,535 @@
+{
+  "assetCategories": {
+    "decal": {
+      "debris": {
+        "dirt": {}
+      }
+    }
+  },
+  "averageColor": "#514233",
+  "categories": [
+    "atlas",
+    "decals",
+    "misc"
+  ],
+  "comp_version": 1,
+  "description": "",
+  "displacementBias": 0.223266,
+  "displacementCalibrationAccuracy": 0.962032,
+  "displacementScale": 1.088507,
+  "environment": {
+    "biome": "undefined",
+    "region": "undefined"
+  },
+  "highest_available_res": 16384,
+  "id": "sltmhnd",
+  "json": {
+    "contentLength": 11358,
+    "uri": "sltmhnd.json"
+  },
+  "maps": [
+    {
+      "averageColor": "#CDCDCD",
+      "bitDepth": 32,
+      "colorSpace": "sRGB",
+      "contentLength": 45345706,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 152,
+      "name": "AO",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "ao",
+      "uri": "sltmhnd_8K_AO.exr"
+    },
+    {
+      "averageColor": "#CDCDCD",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 5627232,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 152,
+      "name": "AO",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "ao",
+      "uri": "sltmhnd_8K_AO.jpg"
+    },
+    {
+      "averageColor": "#514233",
+      "bitDepth": 16,
+      "colorSpace": "sRGB",
+      "contentLength": 42494165,
+      "maxIntensity": 114,
+      "mimeType": "image/x-exr",
+      "minIntensity": 17,
+      "name": "Basecolor",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "basecolor",
+      "uri": "sltmhnd_8K_Basecolor.exr"
+    },
+    {
+      "averageColor": "#514233",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 7324979,
+      "maxIntensity": 114,
+      "mimeType": "image/jpeg",
+      "minIntensity": 17,
+      "name": "Basecolor",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "basecolor",
+      "uri": "sltmhnd_8K_Basecolor.jpg"
+    },
+    {
+      "averageColor": "#808080",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 49408749,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 0,
+      "name": "Bump",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "bump",
+      "uri": "sltmhnd_8K_Bump.exr"
+    },
+    {
+      "averageColor": "#808080",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 5368433,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 0,
+      "name": "Bump",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "bump",
+      "uri": "sltmhnd_8K_Bump.jpg"
+    },
+    {
+      "averageColor": "#989898",
+      "bitDepth": 32,
+      "colorSpace": "sRGB",
+      "contentLength": 48701197,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 0,
+      "name": "Cavity",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "cavity",
+      "uri": "sltmhnd_8K_Cavity.exr"
+    },
+    {
+      "averageColor": "#989898",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 6567509,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 0,
+      "name": "Cavity",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "cavity",
+      "uri": "sltmhnd_8K_Cavity.jpg"
+    },
+    {
+      "averageColor": "#484848",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 46629048,
+      "maxIntensity": 95,
+      "mimeType": "image/x-exr",
+      "minIntensity": 36,
+      "name": "Gloss",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "gloss",
+      "uri": "sltmhnd_8K_Gloss.exr"
+    },
+    {
+      "averageColor": "#484848",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 5184020,
+      "maxIntensity": 95,
+      "mimeType": "image/jpeg",
+      "minIntensity": 36,
+      "name": "Gloss",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "gloss",
+      "uri": "sltmhnd_8K_Gloss.jpg"
+    },
+    {
+      "averageColor": "#8089F7",
+      "bitDepth": 16,
+      "colorSpace": "Linear",
+      "contentLength": 30751191,
+      "maxIntensity": 188,
+      "mimeType": "image/x-exr",
+      "minIntensity": 99,
+      "name": "Normal",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "normal",
+      "uri": "sltmhnd_8K_Normal.exr"
+    },
+    {
+      "averageColor": "#8089F7",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 11916251,
+      "maxIntensity": 188,
+      "mimeType": "image/jpeg",
+      "minIntensity": 99,
+      "name": "Normal",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "normal",
+      "uri": "sltmhnd_8K_Normal.jpg"
+    },
+    {
+      "averageColor": "#434343",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 17928296,
+      "maxIntensity": 255,
+      "mimeType": "image/x-exr",
+      "minIntensity": 0,
+      "name": "Opacity",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "opacity",
+      "uri": "sltmhnd_8K_Opacity.exr"
+    },
+    {
+      "averageColor": "#434343",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 3384555,
+      "maxIntensity": 255,
+      "mimeType": "image/jpeg",
+      "minIntensity": 0,
+      "name": "Opacity",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "opacity",
+      "uri": "sltmhnd_8K_Opacity.jpg"
+    },
+    {
+      "averageColor": "#B7B7B7",
+      "bitDepth": 32,
+      "colorSpace": "Linear",
+      "contentLength": 44003269,
+      "maxIntensity": 219,
+      "mimeType": "image/x-exr",
+      "minIntensity": 160,
+      "name": "Roughness",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "roughness",
+      "uri": "sltmhnd_8K_Roughness.exr"
+    },
+    {
+      "averageColor": "#B7B7B7",
+      "bitDepth": 8,
+      "colorSpace": "Linear",
+      "contentLength": 5074908,
+      "maxIntensity": 219,
+      "mimeType": "image/jpeg",
+      "minIntensity": 160,
+      "name": "Roughness",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "roughness",
+      "uri": "sltmhnd_8K_Roughness.jpg"
+    },
+    {
+      "averageColor": "#212121",
+      "bitDepth": 16,
+      "colorSpace": "sRGB",
+      "contentLength": 41419518,
+      "maxIntensity": 0,
+      "mimeType": "image/x-exr",
+      "minIntensity": 56.1,
+      "name": "Specular",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "specular",
+      "uri": "sltmhnd_8K_Specular.exr"
+    },
+    {
+      "averageColor": "#212121",
+      "bitDepth": 8,
+      "colorSpace": "sRGB",
+      "contentLength": 4684495,
+      "maxIntensity": 0,
+      "mimeType": "image/jpeg",
+      "minIntensity": 56.1,
+      "name": "Specular",
+      "physicalSize": "2x0.5",
+      "resolution": "8192x2048",
+      "type": "specular",
+      "uri": "sltmhnd_8K_Specular.jpg"
+    }
+  ],
+  "meta": [
+    {
+      "key": "scanArea",
+      "name": "Scan Area",
+      "value": "2x0.5 m"
+    },
+    {
+      "key": "height",
+      "name": "Height",
+      "value": "0.008 m"
+    },
+    {
+      "key": "tileable",
+      "name": "Tileable",
+      "value": true
+    },
+    {
+      "key": "texelDensity",
+      "name": "Texel Density",
+      "value": "8192 px/m"
+    },
+    {
+      "key": "calibration",
+      "name": "Calibration",
+      "value": "GretagMacbeth ColorChecker Color Rendition Chart"
+    },
+    {
+      "key": "scanner",
+      "name": "Scanner",
+      "value": "MKX"
+    }
+  ],
+  "models": [],
+  "name": "Tileable Industrial Dirt",
+  "pack": {
+    "_id": "abandoned-factory",
+    "name": "Abandoned Factory"
+  },
+  "physicalSize": null,
+  "points": 1,
+  "previews": {
+    "images": [
+      {
+        "contentLength": 128405,
+        "resolution": "360x360",
+        "tags": [
+          "thumb"
+        ],
+        "uri": "sltmhnd_Grid_360.png"
+      },
+      {
+        "contentLength": 170824,
+        "resolution": "420x420",
+        "tags": [
+          "thumb"
+        ],
+        "uri": "sltmhnd_Grid_420.png"
+      },
+      {
+        "contentLength": 456101,
+        "resolution": "720x720",
+        "tags": [
+          "thumb",
+          "retina"
+        ],
+        "uri": "sltmhnd_Grid_720.png"
+      },
+      {
+        "contentLength": 600877,
+        "resolution": "840x840",
+        "tags": [
+          "thumb",
+          "retina"
+        ],
+        "uri": "sltmhnd_Grid_840.png"
+      },
+      {
+        "contentLength": 1914375,
+        "resolution": "1440x768",
+        "tags": [
+          "preview",
+          "clay"
+        ],
+        "uri": "sltmhnd_PopupClay_1440.png"
+      },
+      {
+        "contentLength": 3508685,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview",
+          "clay"
+        ],
+        "uri": "sltmhnd_PopupClay_1920.png"
+      },
+      {
+        "contentLength": 7396864,
+        "resolution": "2880x1536",
+        "tags": [
+          "preview",
+          "clay",
+          "retina"
+        ],
+        "uri": "sltmhnd_PopupClay_2880.png"
+      },
+      {
+        "contentLength": 12989944,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "clay",
+          "retina"
+        ],
+        "uri": "sltmhnd_PopupClay_3840.png"
+      },
+      {
+        "contentLength": 1749229,
+        "resolution": "1440x768",
+        "tags": [
+          "preview"
+        ],
+        "uri": "sltmhnd_Popup_1440.png"
+      },
+      {
+        "contentLength": 3216976,
+        "resolution": "1920x1080",
+        "tags": [
+          "preview"
+        ],
+        "uri": "sltmhnd_Popup_1920.png"
+      },
+      {
+        "contentLength": 6767600,
+        "resolution": "2880x1536",
+        "tags": [
+          "preview",
+          "retina"
+        ],
+        "uri": "sltmhnd_Popup_2880.png"
+      },
+      {
+        "contentLength": 12275004,
+        "resolution": "3840x2160",
+        "tags": [
+          "preview",
+          "retina"
+        ],
+        "uri": "sltmhnd_Popup_3840.png"
+      }
+    ],
+    "relativeSize": "1x1",
+    "scaleReferences": []
+  },
+  "process_date": "2024-04-17 13:33:37",
+  "properties": [],
+  "referencePreviews": {
+    "maps": [],
+    "models": []
+  },
+  "references": [],
+  "revised": false,
+  "semanticTags": {
+    "architectural_style": {},
+    "asset_type": "decal",
+    "collection": [
+      "Abandoned Factory"
+    ],
+    "contains": [
+      "dirt",
+      "sand",
+      "gravel"
+    ],
+    "environment": [
+      "industrial"
+    ],
+    "industry": [
+      "games",
+      "VFX"
+    ],
+    "interior_exterior": [
+      "exterior"
+    ],
+    "latin_name": [],
+    "locations": {
+      "Global": {
+        "Global": {}
+      }
+    },
+    "maxSize": 2,
+    "minSize": 0.5,
+    "name": "Tileable Industrial Dirt",
+    "orientation": [
+      "floor"
+    ],
+    "resolution": 16384,
+    "season": [],
+    "state": [
+      "old"
+    ],
+    "subject_matter": "manmade",
+    "theme": [
+      "aligned",
+      " border",
+      " tileable"
+    ]
+  },
+  "tags": [
+    "decal",
+    "industrial",
+    "dirt road",
+    "gravel",
+    "urban",
+    "strassa",
+    "archviz"
+  ],
+  "texelDensity": 8192,
+  "texture_type": "basic",
+  "ue_plugin_archives": [
+    {
+      "contentLength": 43146351,
+      "gltfVersion": "2.0",
+      "tier": 0,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_0/sltmhnd_tier_0.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 12577095,
+      "gltfVersion": "2.0",
+      "tier": 1,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_1/sltmhnd_tier_1.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 3495851,
+      "gltfVersion": "2.0",
+      "tier": 2,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_2/sltmhnd_tier_2.zip",
+      "version": 1
+    },
+    {
+      "contentLength": 601982,
+      "gltfVersion": "2.0",
+      "tier": 3,
+      "type": "gltf",
+      "uri": "ue_plugin_archives/tier_3/sltmhnd_tier_3.zip",
+      "version": 1
+    }
+  ],
+  "version": 2
+}
