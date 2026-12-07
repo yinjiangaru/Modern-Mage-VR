@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "2.0.0",
+	"FriendlyName": "Advanced Insects System",
+	"Description": "Realistic Insect Simulation Made Easy and Efficient",
+	"Category": "BitProtectStudio",
+	"CreatedBy": "Taueron",
+	"CreatedByURL": "https://www.fab.com/sellers/BitProtectStudio",
+	"DocsURL": "https://docs.google.com/document/d/1zZHVGfs1Fu_yA6SeHReUcCnR0rsO3Q5pxyaFwUFuZug/edit",
+	"MarketplaceURL": "",
+	"SupportURL": "https://discord.gg/DN4PhbmShg",
+	"EngineVersion": "5.6.0",
+	"CanContainContent": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "AdvancedInsectsSystem",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Android",
+				"Mac",
+				"IOS",
+				"Linux"
+			]
+		}
+	]
+}
