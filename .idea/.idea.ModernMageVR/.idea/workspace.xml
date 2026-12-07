@@ -19,33 +19,45 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="61c86ad4-568f-4a68-a968-03efcc913868" name="更改" comment="">
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Idle/Zombie_Idle_Search.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Run/Zombie_Run_01_Forward.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/ZombieMove2.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_01_Back.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_01_Forward.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_01_Left.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_01_Right.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_02_Forward.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_03_Forward.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/AnimationSequence/Zombie_Walk/Zombie_Walk_Fast01_Forward.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/M_UE4Man_Body.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/M_UE4Man_ChestLogo.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/ML_GlossyBlack_Latex_UE4.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/ML_Plastic_Shiny_Beige.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/ML_Plastic_Shiny_Beige_LOGO.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/ML_SoftMetal_UE4.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/T_ML_Aluminum01.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/T_ML_Aluminum01_N.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/T_ML_Rubber_Blue_01_D.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Materials/MaterialLayers/T_ML_Rubber_Blue_01_N.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Mesh/SK_Mannequin.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Mesh/SK_Mannequin_PhysicsAsset.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Mesh/UE4_Mannequin_Skeleton.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Textures/UE4Man_Logo_N.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Textures/UE4_LOGO_CARD.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Textures/UE4_Mannequin_MAT_MASKA.uasset" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Content/Zombie_Anims/Demo/Mannequin/Character/Textures/UE4_Mannequin__normals.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Anim/Spider/Spider01/AS_ArachnicAlienHead_WalkFW.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Anim/Spider/Spider01/AS_ArachnicAlienHead_WalkFW.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Anim/Zombie/Zombie30/ABP_Zombie30.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Anim/Zombie/Zombie30/ABP_Zombie30.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Anim/Zombie/Zombie30/Attack/IP_Scream_07_Montage.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Anim/Zombie/Zombie30/Attack/IP_Scream_07_Montage.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/BP_AIBase.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/BP_AIBase.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/FlyMonster/BP_FlyMonster.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/FlyMonster/BP_FlyMonster.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/Spider/AI/Behaviors/BT_SN_DemoPawn.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/Spider/AI/Behaviors/BT_SN_DemoPawn.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/Spider/BP_DemoSpider.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/Spider/BP_DemoSpider.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/Spider/BP_Spider.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/AIBase/Spider/BP_Spider.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/StateTree/ST_FlyAttack.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/StateTree/ST_FlyAttack.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/StateTree/Task/Attack/STT_FlyRemoteAttack.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/StateTree/Task/Attack/STT_FlyRemoteAttack.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/StateTree/Task/STT_FlyMove.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/AI/StateTree/Task/STT_FlyMove.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/BP_VRPlayer.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/BP_VRPlayer.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/Magic/BP_敌人火球.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/Magic/BP_敌人火球.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/Magic/BP_毒液.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/Magic/BP_毒液.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/Magic/BP_火球.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Blueprints/Player/Magic/BP_火球.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Level/Test/TestAILevel.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Level/Test/TestAILevel.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Level/Test/新建文件夹/TestAILevel_FlyAttack.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Level/Test/新建文件夹/TestAILevel_FlyAttack.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Level/Test/新建文件夹/TestAILevel_Spider.umap" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Level/Test/新建文件夹/TestAILevel_Spider.umap" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/opaawmea.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/opaawmea.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/opaawmea_Anim.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/opaawmea_Anim.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/ophanim_angel/Materials/Material.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/ophanim_angel/Materials/Material.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/ophanim_angel/Materials/Material_006.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/ophanim_angel/Materials/Material_006.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/ophanim_angel/Materials/Material_009.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/FlyMonster/ophanim_angel/Materials/Material_009.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/NewMaterial.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/NewMaterial1.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Body.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Body_BaseColor.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Body_Normal.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Body_Roughness.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_EYE.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Leg_BaseColor.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Leg_Metallic.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Leg_Normal.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/PumpkinSpider_Leg_Roughness.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/pumpkin_reaper_spider_fbx.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/pumpkin_reaper_spider_fbx_PhysicsAsset.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Pumpkin_Reaper_Spider_Rigged_FREE/pumpkin_reaper_spider_fbx_Skeleton.uasset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Spider01/SKM_ArachnidAlienHead_Free.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Spider01/SKM_ArachnidAlienHead_Free.uasset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Spider01/SKM_ArachnidAlienHead_Free_PhysicsAsset.uasset" beforeDir="false" afterPath="$PROJECT_DIR$/Content/VRShootZombie/Mesh/Spider/Spider01/SKM_ArachnidAlienHead_Free_PhysicsAsset.uasset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
